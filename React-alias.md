@@ -78,5 +78,5 @@ FuseBox.init({
 #### Pitfall
  - babel플러그인, fusebox 경우, 임포트 시 “~”나 다른 특수문자?로 path를 명시해줘야 동작한다.
 
-### 여러 방법중에 huey는 jsconifg 방식을 사용하고있습니다~
+### 여러 방법중에 저는 jsconifg 방식을 사용하고있습니다~
 
