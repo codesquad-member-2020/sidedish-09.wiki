@@ -34,3 +34,7 @@ function App() {
 
 export default App;
 ```
+
+-  환경변수를 사용하는 쪽에서는 ‘process.env.환경변수명’ 으로 값을 호출
+
+> 커스텀 환경변수를 사용할 때 주의할 점은 환경변수의 이름이 반드시 ‘REACT_APP_’으로 시작해야 한다는 점이다. ‘REACT_APP_’으로 시작하지 않은 환경변수는 무시한다.
