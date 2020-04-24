@@ -61,8 +61,8 @@ module.exports = {
 	{
 	    plugin: CracoAlias,
 	    options: {
-	        source: 'tsconfig',
-	        tsConfigPath: 'tsconfig.paths.json',
+	        source: 'jsconfig',
+	        tsConfigPath: 'jsconfig.paths.json',
 	    },
 	},
     ],
