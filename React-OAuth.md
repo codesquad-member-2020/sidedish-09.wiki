@@ -1,3 +1,3 @@
 - [How to Securely Implement OAuth in React](https://fusionauth.io/blog/2020/03/10/securely-implement-oauth-in-react)
 - [React-OAuth-flow packages](https://www.npmjs.com/package/react-oauth-flow)
-- [React Social Login](https://www.npmjs.com/package/react-social-lo)(Amazon, Facebook, GitHub, Google, Instagram지원 사용해 볼만 한듯)
+- [React Social Login](https://www.npmjs.com/package/react-social-login)(Amazon, Facebook, GitHub, Google, Instagram지원 사용해 볼만 한듯)
