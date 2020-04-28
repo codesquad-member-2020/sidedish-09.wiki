@@ -1,20 +1,12 @@
-# 편집기록
+# Item 세부사항 조회
 
-|날짜|내용|버전|작성자(닉네임)|
-|---|---|---|---|
-| 2020-04-28 | api 기록 | 1.0 | Dingo ||
-
-# API 목록
-
-## 1. Item 세부사항 조회
+## Request
 
 ### Method & Path
 
 GET **http://ec2-3-34-46-173.ap-northeast-2.compute.amazonaws.com:8080/items/{hash}**
 
----
-
-### Success response
+## Response
 
 Status code: 200
 
@@ -48,7 +40,9 @@ Status code: 200
 }
 ```
 
-## 2. Category 조회
+# Category 조회
+
+## Request
 
 ### Method & Path
 
@@ -64,9 +58,7 @@ application/json
 |---|---|---|
 | type | string | carousel or best |
 
----
-
-### Success response
+## Response
 
 Status code: 200
 
@@ -441,3 +433,9 @@ Status code: 200
     }
 ]
 ```
+
+# 편집기록
+
+|날짜|내용|버전|작성자(닉네임)|
+|---|---|---|---|
+| 2020-04-28 | api 기록 | 1.0 | Dingo |
