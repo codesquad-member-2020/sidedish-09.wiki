@@ -58,6 +58,11 @@ application/json
 |---|---|---|
 | type | string | carousel or best |
 
+### description
+
+캐로셀 리스트를 요청하기 위해 url에 쿼리 파라미터 type=carousel
+베스트 리스트를 요청하기 위해 url에 쿼리 파라미터 type=best
+
 ## Response
 
 Status code: 200
