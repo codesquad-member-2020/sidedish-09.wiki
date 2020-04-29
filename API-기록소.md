@@ -4,7 +4,7 @@
 
 ### Method & Path
 
-GET **http://ec2-3-34-46-173.ap-northeast-2.compute.amazonaws.com:8080/items/{hash}**
+GET *http://ec2-13-124-100-164.ap-northeast-2.compute.amazonaws.com:8080//items/{hash}**
 
 ## Response
 
@@ -46,7 +46,7 @@ Status code: 200
 
 ### Method & Path
 
-GET **http://ec2-3-34-46-173.ap-northeast-2.compute.amazonaws.com:8080/categories**
+GET **http://ec2-13-124-100-164.ap-northeast-2.compute.amazonaws.com:8080//categories**
 
 ### Content type
 
