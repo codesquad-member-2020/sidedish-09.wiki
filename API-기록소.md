@@ -4,7 +4,7 @@
 
 ### Method & Path
 
-GET *http://ec2-13-124-100-164.ap-northeast-2.compute.amazonaws.com:8080//items/{hash}**
+GET **http://ec2-13-124-100-164.ap-northeast-2.compute.amazonaws.com:8080//items/{hash}**
 
 ## Response
 
